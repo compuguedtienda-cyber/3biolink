@@ -235,7 +235,7 @@ body {
 }
 
 .clima-ciudad {
-  margin-top: 4px;
+  margin-top: 9px;
   padding-left: 6px;
   color: var(--clima-ciudad);
   font-size: 13px;
@@ -818,7 +818,7 @@ body {
   }
 
   .clima-ciudad {
-    margin-top: 2px;
+    margin-top: 5px;
     font-size: 11px;
   }
 
